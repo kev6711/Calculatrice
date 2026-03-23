@@ -1,0 +1,39 @@
+body {
+    overflow: hidden;
+    margin: 0;
+}
+.calc-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 50vh;
+}
+.result-container,
+.button-container {
+    width: 500px;
+}
+#result {
+    width: 98%;
+    border: 2px solid black;
+}
+.button-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 5px;
+}
+input,
+button {
+    min-height: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+#equal {
+    grid-row: 3/6;
+    grid-column: 4;
+}
+#dot {
+    grid-column: 2/4;
+}
